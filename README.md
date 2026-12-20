@@ -1,7 +1,8 @@
-# 3DBP —— 把电竞赛事的 Ban/Pick 搬进实时 3D 电竞馆
+# 3DBP —— 把《第五人格》IVL 赛事的 Ban/Pick 搬进实时 3D 电竞馆
 
-> 一个跑在 BP（Ban/Pick）选人流程里的**实时 3D 舞台**：Godot 4.8 实时渲染 + BP 插件同步选人 +
-> 可独立运行的 WPF 桌面版（3DBP Studio）。选一个角色，他就走进场馆、打招呼、拉椅子入座、玩手机、戴耳麦。
+> 面向 **《第五人格》IVL（Identity V League）** 职业联赛风格的**实时 3D 电竞馆舞台**（非官方社区项目）：
+> 一个跑在 BP（Ban/Pick）选人流程里的 3D 舞台 —— Godot 4.8 实时渲染 + BP 插件同步选人 +
+> 可独立运行的 WPF 桌面版（3DBP Studio）。在 BP 里选中 IVL 角色，他就走进场馆、打招呼、拉椅子入座、玩手机、戴耳麦。
 
 ![实时舞台](docs/godot_realtime.png)
 ![入座](docs/showcase/09_sit.png)
@@ -145,4 +146,4 @@ Godot_v4.8-stable_win64.exe --path godot
 - **注意**：`godot/assets/`、`assets/`、`app/assets/` 中的场馆模型/贴图/角色模型等游戏美术素材来自
   《第五人格》相关资源，**版权归原权利人，不在 MIT 许可内，仅供非商业学习研究**；
   第三方组件与素材来源详见 [`NOTICE.md`](NOTICE.md)。BP 宿主（neo-bpsys-wpf）与 3DViewerIDV 不包含在本仓库中。
-- 本项目为非官方社区项目，与游戏官方及 BP 宿主作者无隶属关系。
+- 本项目为面向 **《第五人格》IVL（Identity V League）** 赛事的非官方社区项目，与网易 /《第五人格》官方、IVL 赛事官方及 BP 宿主作者均无隶属或合作关系，相关名称与标识归各自权利人所有。
