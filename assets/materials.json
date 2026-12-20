@@ -1,0 +1,1282 @@
+{
+ "materials": [
+  {
+   "name": "1786135959046",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "AT_Birch 1_0",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "NORMAL_MAP",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "AT_Birch 2_0",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "NORMAL_MAP",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "AT_Birch 3_0",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "NORMAL_MAP",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_AccentRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_AluMetal",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_LeatherBlack",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_LeatherRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_Plastic",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_Rubber",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "Fully Transparent",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_030230",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_031550",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_032523",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_050254",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_052402",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260811_033536",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceConcrete.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "MIX_RGB",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "TEX_WAVE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceCrowd.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceCrowdBlue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceCrowdRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceFloor.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceFrame",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceLED_Blue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceLED_Red",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceRail",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceSeat.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "MIX_RGB",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "TEX_WAVE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceWood.016",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Desk_Carbon",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAPPING",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "UVMAP"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Desk_FrameMetal",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "MAPPING",
+    "MIX_RGB",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "UVMAP"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Pixel_RFS",
+   "node_types": [
+    "EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Pixel_YFS",
+   "node_types": [
+    "EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_BandPanel.014",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CeilingBacking",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CeilingPanel.014",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CoveBlue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CoveRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_Fixture",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_FogVolume.014",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "MAP_RANGE",
+    "OUTPUT_MATERIAL",
+    "PRINCIPLED_VOLUME",
+    "SEPXYZ",
+    "TEX_COORD"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LED_Cool",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LensBlue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LensRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LensWhite",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_RibSteel",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_StageReflect",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_Truss",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_TrussDark",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "UV 纹理检查器",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "キャスター.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "パイプ中.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "パイプ前.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "パイプ後.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "上半身",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "上口",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "上牙",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "下半身",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "下口",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "下牙",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "中密度纤维板因布亚瓜拉拉皮斯*",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "刀",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "嘴绳上",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "嘴绳下",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "嘴绳连",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发.002",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发1",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发3",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "宝石",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "布",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "彩球",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "手持",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "挂件",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.002",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.003",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.004",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新規材質1",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新規材質2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "棍",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "棍2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "灰尘着色器",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "眼",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼睛",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼镜",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼镜片",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼镜片.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "程序黑丝",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "背もたれ.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "脖子",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "脸",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "脸.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "腰掛け.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "腰掛け上.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "腿",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "腿.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "船",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "螃蟹",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "裙子",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "裙摆",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "裤腿",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体.002",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体.003",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "镜子",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "镜子鸟",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "面",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "饰品",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  }
+ ]
+}

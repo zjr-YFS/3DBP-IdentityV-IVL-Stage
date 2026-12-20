@@ -1,0 +1,15 @@
+# Godot 缓存与导出产物
+godot/.godot/
+*.pck
+stage_out/
+# .NET 构建产物
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# 日志 / 本地临时文件
+*.log
+_deploy/
+_inspect/
+*_shot*.png

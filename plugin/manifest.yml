@@ -1,0 +1,9 @@
+id: top.plfjy.bpsys.Stage3D
+name: 3DBP 3D 电竞馆舞台
+description: 把 RFS 电竞馆 Blender 场景作为实时 3D 舞台嵌入 BP 直播画面（Godot 渲染，原生嵌入）。
+entranceAssembly: neo-bpsys-wpf.Stage3D.dll
+url: https://github.com/PLFJY/neo-bpsys-wpf/
+version: 0.1.0.0
+apiVersion: 3.0.0.0
+author: 3DBP
+icon: icon.png

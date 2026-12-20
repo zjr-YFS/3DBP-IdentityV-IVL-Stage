@@ -1,0 +1,4178 @@
+{
+ "lights": [
+  {
+   "name": "LGT_Mover_A1",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.78112,
+    6.6,
+    -6.58112
+   ],
+   "quaternion": [
+    0.743716,
+    0.54813,
+    -0.30805,
+    0.227037
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.675404,
+    -0.296016,
+    -0.675428
+   ],
+   "up": [
+    0.209312,
+    0.955183,
+    -0.209319
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.15,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A3",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -6.38112,
+    6.6,
+    -6.58112
+   ],
+   "quaternion": [
+    0.720551,
+    0.578233,
+    0.298469,
+    -0.239517
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.690339,
+    -0.216556,
+    -0.690316
+   ],
+   "up": [
+    -0.153131,
+    0.97627,
+    -0.153126
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.15,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A5",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -5.95685,
+    7.4,
+    5.15685
+   ],
+   "quaternion": [
+    0.321871,
+    0.206976,
+    0.777086,
+    -0.499697
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.643352,
+    -0.414928,
+    0.643377
+   ],
+   "up": [
+    -0.293393,
+    0.909854,
+    0.293405
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.3,
+    0.75,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A7",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.35685,
+    7.4,
+    5.15685
+   ],
+   "quaternion": [
+    0.307534,
+    0.22776,
+    -0.742437,
+    0.54985
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.67639,
+    -0.29158,
+    0.676371
+   ],
+   "up": [
+    0.206181,
+    0.956547,
+    0.206175
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.3,
+    0.75,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_BeamIn0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn4",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn5",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "LGT_Mover_B1",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    6.2,
+    -6.7
+   ],
+   "quaternion": [
+    2e-05,
+    6e-06,
+    -0.964081,
+    0.26561
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    2.2e-05,
+    -0.858903,
+    0.512139
+   ],
+   "up": [
+    3.6e-05,
+    0.512139,
+    0.858902
+   ],
+   "energy_w": 21000.0,
+   "color": [
+    0.55,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B3",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -5.14974,
+    6.6,
+    2.3
+   ],
+   "quaternion": [
+    0.838833,
+    0.215361,
+    -0.484273,
+    0.124332
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.417175,
+    -0.876322,
+    -0.240883
+   ],
+   "up": [
+    0.758896,
+    0.481725,
+    -0.438198
+   ],
+   "energy_w": 21000.0,
+   "color": [
+    0.55,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B5",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.58897,
+    6.8,
+    2.9
+   ],
+   "quaternion": [
+    0.837052,
+    0.222101,
+    0.483292,
+    -0.128235
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.429359,
+    -0.868453,
+    -0.24787
+   ],
+   "up": [
+    -0.752118,
+    0.495771,
+    -0.4342
+   ],
+   "energy_w": 21000.0,
+   "color": [
+    0.35,
+    0.85,
+    0.95
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_BeamOut0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut4",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut5",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "LGT_Mover_A0",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    8.3,
+    6.6,
+    -0.5
+   ],
+   "quaternion": [
+    0.569214,
+    0.419519,
+    -0.569214,
+    0.419519
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.955183,
+    -0.296016,
+    -0.0
+   ],
+   "up": [
+    0.296016,
+    0.955183,
+    0.0
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.12,
+    0.22
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A2",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    6.6,
+    -9.1
+   ],
+   "quaternion": [
+    0.779922,
+    0.625877,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -0.216556,
+    -0.97627
+   ],
+   "up": [
+    0.0,
+    0.97627,
+    -0.216556
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.12,
+    0.22
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A4",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -8.3,
+    7.4,
+    -0.5
+   ],
+   "quaternion": [
+    0.594754,
+    0.38245,
+    0.594754,
+    -0.38245
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.909854,
+    -0.414929,
+    -0.0
+   ],
+   "up": [
+    -0.414929,
+    0.909854,
+    -0.0
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.3,
+    0.55
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A6",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    7.4,
+    7.5
+   ],
+   "quaternion": [
+    0.0,
+    -0.0,
+    0.803611,
+    -0.595156
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.0,
+    -0.29158,
+    0.956547
+   ],
+   "up": [
+    -0.0,
+    0.956547,
+    0.29158
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.3,
+    0.55
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_AudWash0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_Mover_B0",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.06936,
+    6.2,
+    -3.6
+   ],
+   "quaternion": [
+    0.48204,
+    0.132805,
+    0.834918,
+    -0.230025
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.443525,
+    -0.858903,
+    0.25607
+   ],
+   "up": [
+    -0.743831,
+    0.512139,
+    0.429452
+   ],
+   "energy_w": 7140.0,
+   "color": [
+    1.0,
+    0.35,
+    0.75
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B2",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -5.14974,
+    6.6,
+    -3.3
+   ],
+   "quaternion": [
+    0.484294,
+    0.124337,
+    -0.838821,
+    0.215358
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.417186,
+    -0.876322,
+    0.240863
+   ],
+   "up": [
+    0.758917,
+    0.481725,
+    0.438161
+   ],
+   "energy_w": 7140.0,
+   "color": [
+    1.0,
+    0.35,
+    0.75
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B4",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    6.8,
+    6.3
+   ],
+   "quaternion": [
+    0.966554,
+    0.256463,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -0.868453,
+    -0.495771
+   ],
+   "up": [
+    0.0,
+    0.495771,
+    -0.868453
+   ],
+   "energy_w": 7140.0,
+   "color": [
+    1.0,
+    0.55,
+    0.25
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_EdgeBlue0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "RF_EdgeBlue1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "RF_EdgeBlue2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "RF_EdgeBlue3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "聚光",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -9.42,
+    16.83,
+    13.16
+   ],
+   "quaternion": [
+    0.335943,
+    -0.083517,
+    0.851821,
+    0.393151
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.406436,
+    -0.676915,
+    -0.613675
+   ],
+   "up": [
+    -0.506657,
+    -0.725902,
+    0.46515
+   ],
+   "energy_w": 5237.1,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 85.656,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.001",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    14.79,
+    16.83,
+    11.94
+   ],
+   "quaternion": [
+    0.305306,
+    -0.194899,
+    -0.863276,
+    -0.351507
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.551137,
+    -0.676915,
+    -0.487887
+   ],
+   "up": [
+    0.39011,
+    -0.725902,
+    0.566463
+   ],
+   "energy_w": 5237.1,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 85.656,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.002",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    7.03,
+    16.83,
+    -25.17
+   ],
+   "quaternion": [
+    0.586924,
+    -0.510778,
+    -0.622961,
+    0.080899
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.541426,
+    -0.465122,
+    0.700371
+   ],
+   "up": [
+    0.813906,
+    -0.498782,
+    0.29795
+   ],
+   "energy_w": 5237.1,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 85.656,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "LGT_AudCross0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_Follow_CHAR_Batter",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.20822,
+    4.9,
+    3.81257
+   ],
+   "quaternion": [
+    0.602221,
+    0.100165,
+    -0.781288,
+    0.129948
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.31303,
+    -0.946161,
+    0.082411
+   ],
+   "up": [
+    0.914984,
+    0.323696,
+    0.240886
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Cheer",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.00068,
+    4.9,
+    3.98783
+   ],
+   "quaternion": [
+    0.594486,
+    0.100021,
+    -0.786803,
+    0.132378
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.314788,
+    -0.944944,
+    0.089388
+   ],
+   "up": [
+    0.909005,
+    0.327233,
+    0.258125
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Composer",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.13295,
+    4.9,
+    3.4877
+   ],
+   "quaternion": [
+    0.626352,
+    0.100587,
+    -0.763244,
+    0.122571
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.30709,
+    -0.949717,
+    0.061097
+   ],
+   "up": [
+    0.931461,
+    0.313109,
+    0.18532
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Puppet",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.31474,
+    4.9,
+    3.68319
+   ],
+   "quaternion": [
+    0.608748,
+    0.100282,
+    -0.776534,
+    0.127923
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.31149,
+    -0.947159,
+    0.076579
+   ],
+   "up": [
+    0.91977,
+    0.320766,
+    0.226124
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Queen",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    3.30183,
+    4.9,
+    0.97021
+   ],
+   "quaternion": [
+    0.725554,
+    0.102437,
+    -0.673816,
+    0.095132
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.276095,
+    -0.960913,
+    -0.020444
+   ],
+   "up": [
+    0.95829,
+    0.276851,
+    -0.070958
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "聚光.003",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    12.52,
+    15.43,
+    2.45
+   ],
+   "quaternion": [
+    0.909961,
+    0.0,
+    0.0,
+    -0.414693
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.75471,
+    -0.656059,
+    0.0
+   ],
+   "up": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2058.2,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.004",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    2.41,
+    15.34,
+    13.69
+   ],
+   "quaternion": [
+    0.871496,
+    0.343292,
+    -0.128351,
+    -0.325839
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.479811,
+    -0.55196,
+    -0.681998
+   ],
+   "up": [
+    0.447431,
+    0.514711,
+    -0.731354
+   ],
+   "energy_w": 2058.2,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "LGT_AudUp0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp8",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp9",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AvFill0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "聚光.005",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -18.52,
+    9.94,
+    7.05
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1407.9,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.006",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -15.79,
+    1.74,
+    -0.18
+   ],
+   "quaternion": [
+    0.706676,
+    0.024678,
+    -0.024678,
+    -0.706676
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.997564,
+    -0.0,
+    -0.069756
+   ],
+   "up": [
+    0.069756,
+    0.0,
+    -0.997564
+   ],
+   "energy_w": 1407.9,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "Light",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "POINT",
+   "position": [
+    4.07625,
+    5.90386,
+    -1.00545
+   ],
+   "quaternion": [
+    0.570948,
+    0.169076,
+    0.75588,
+    -0.272171
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.566393,
+    -0.794672,
+    0.218391
+   ],
+   "up": [
+    -0.771101,
+    0.604525,
+    0.199883
+   ],
+   "energy_w": 1000.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0
+  },
+  {
+   "name": "LGT_AudKick0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudKick1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudKick2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudKick3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AvWashRed0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "LGT_AvWashRed1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "LGT_AvWashRed2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "LGT_AvWashRed3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "RF_ScreenAcc0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 540.0,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_ScreenAcc1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 540.0,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_ScreenAcc2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 540.0,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_RoofWash0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash4",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash5",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash6",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash7",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_CeilingFill",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 135.0,
+   "color": [
+    0.62,
+    0.68,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 24.0,
+   "area_size_y_m": 0.25,
+   "shape": "SQUARE"
+  }
+ ]
+}

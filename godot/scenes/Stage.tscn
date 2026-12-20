@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/stage_bridge.gd" id="1_stage"]
+
+[node name="Stage" type="Node3D"]
+script = ExtResource("1_stage")
+glb_path = "res://assets/rfs_arena.glb"

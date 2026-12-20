@@ -1,0 +1,36 @@
+{
+ "mode": "shell",
+ "groups": [
+  {
+   "group": "shell",
+   "object": "STATIC_shell",
+   "lightmap": "C:\\Users\\win\\WorkBuddy\\2026-12-13-20-01-43\\3dbp\\assets\\lightmaps\\LM_shell.png",
+   "size": 2048,
+   "tris": 95288
+  },
+  {
+   "group": "audience",
+   "object": "STATIC_audience",
+   "lightmap": "C:\\Users\\win\\WorkBuddy\\2026-12-13-20-01-43\\3dbp\\assets\\lightmaps\\LM_audience.png",
+   "size": 1024,
+   "tris": 304453
+  },
+  {
+   "group": "stage",
+   "object": "STATIC_stage",
+   "lightmap": "C:\\Users\\win\\WorkBuddy\\2026-12-13-20-01-43\\3dbp\\assets\\lightmaps\\LM_stage.png",
+   "size": 1024,
+   "tris": 10814
+  },
+  {
+   "group": "characters",
+   "object": "STATIC_characters",
+   "lightmap": "C:\\Users\\win\\WorkBuddy\\2026-12-13-20-01-43\\3dbp\\assets\\lightmaps\\LM_characters.png",
+   "size": 1024,
+   "tris": 96293
+  }
+ ],
+ "source": "D:\\新建文件夹 (4)\\RFS 225rce_uvfix_show.blend",
+ "glb": "C:\\Users\\win\\WorkBuddy\\2026-12-13-20-01-43\\3dbp\\assets\\build\\rfs_stage_shell.glb",
+ "seconds": 440.7
+}

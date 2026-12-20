@@ -1,0 +1,370 @@
+<Window x:Class="ThreeDbp.Studio.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Title="3DBP Studio · RFS 电竞馆" Height="880" Width="1460"
+        MinHeight="620" MinWidth="1080"
+        WindowStyle="None" AllowsTransparency="False"
+        Background="#0B0D10" TextOptions.TextFormattingMode="Display"
+        WindowStartupLocation="CenterScreen">
+
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="40" ResizeBorderThickness="6"
+                            GlassFrameThickness="0" CornerRadius="0"
+                            UseAeroCaptionButtons="False" />
+    </shell:WindowChrome.WindowChrome>
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="Bg" Color="#0B0D10" />
+        <SolidColorBrush x:Key="Panel" Color="#12161B" />
+        <SolidColorBrush x:Key="Panel2" Color="#181D24" />
+        <SolidColorBrush x:Key="Line" Color="#222831" />
+        <SolidColorBrush x:Key="Text" Color="#E9EDF3" />
+        <SolidColorBrush x:Key="Muted" Color="#8B94A2" />
+        <SolidColorBrush x:Key="Accent" Color="#4C8DFF" />
+        <SolidColorBrush x:Key="AccentDim" Color="#16233A" />
+
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource Panel}" />
+            <Setter Property="BorderBrush" Value="{StaticResource Line}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Padding" Value="14" />
+            <Setter Property="Margin" Value="0,0,0,10" />
+        </Style>
+
+        <Style x:Key="Section" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="11.5" />
+            <Setter Property="Foreground" Value="{StaticResource Muted}" />
+            <Setter Property="Margin" Value="0,0,0,8" />
+        </Style>
+
+        <Style x:Key="Body" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="Foreground" Value="{StaticResource Text}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Style x:Key="Btn" TargetType="Button">
+            <Setter Property="Foreground" Value="{StaticResource Text}" />
+            <Setter Property="Background" Value="{StaticResource Panel2}" />
+            <Setter Property="BorderBrush" Value="{StaticResource Line}" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="Padding" Value="12,7" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="b" CornerRadius="8"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="1" SnapsToDevicePixels="True">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+                                              HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#242B34" />
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#2D3743" />
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="b" Property="Opacity" Value="0.4" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="BtnAccent" TargetType="Button" BasedOn="{StaticResource Btn}">
+            <Setter Property="Background" Value="{StaticResource AccentDim}" />
+            <Setter Property="BorderBrush" Value="#2F5CA8" />
+            <Setter Property="Foreground" Value="#BBD3FF" />
+        </Style>
+
+        <Style x:Key="CamItem" TargetType="ListBoxItem">
+            <Setter Property="Margin" Value="0,0,0,3" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border x:Name="b" CornerRadius="8" Background="Transparent"
+                                BorderBrush="Transparent" BorderThickness="1" Padding="10,7">
+                            <ContentPresenter />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#1B212A" />
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="{StaticResource AccentDim}" />
+                                <Setter TargetName="b" Property="BorderBrush" Value="#33558F" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="ChromeBtn" TargetType="Button">
+            <Setter Property="Width" Value="46" />
+            <Setter Property="Height" Value="40" />
+            <Setter Property="Foreground" Value="{StaticResource Muted}" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="b" Background="Transparent">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#1C2229" />
+                                <Setter Property="Foreground" Value="{StaticResource Text}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="Divider" TargetType="Border">
+            <Setter Property="Height" Value="1" />
+            <Setter Property="Background" Value="{StaticResource Line}" />
+            <Setter Property="Margin" Value="0,12" />
+        </Style>
+    </Window.Resources>
+
+    <Grid Background="{StaticResource Bg}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- 标题栏 -->
+        <Border Grid.Row="0" Background="#0E1216" BorderBrush="{StaticResource Line}" BorderThickness="0,0,0,1">
+            <Grid>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="16,0,0,0">
+                    <Border Width="16" Height="16" CornerRadius="4" Background="{StaticResource Accent}" />
+                    <TextBlock Text="3DBP Studio" Foreground="{StaticResource Text}" FontSize="13"
+                               FontWeight="SemiBold" Margin="9,0,0,0" VerticalAlignment="Center" />
+                    <TextBlock Text="·  RFS 电竞馆  ·  实时 3D 舞台" Foreground="{StaticResource Muted}"
+                               FontSize="12" Margin="8,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center"
+                            shell:WindowChrome.IsHitTestVisibleInChrome="True">
+                    <Border x:Name="ModeBadge" Background="#16233A" BorderBrush="#2F5CA8" BorderThickness="1"
+                            CornerRadius="11" Padding="10,3" Margin="0,0,12,0" VerticalAlignment="Center">
+                        <TextBlock x:Name="ModeText" Text="Media3D 预览" Foreground="#BBD3FF" FontSize="11.5" />
+                    </Border>
+                    <Button x:Name="BtnMin" Style="{StaticResource ChromeBtn}" Content="—" Click="OnMinimize" />
+                    <Button x:Name="BtnMax" Style="{StaticResource ChromeBtn}" Content="□" Click="OnMaximize" />
+                    <Button x:Name="BtnClose" Style="{StaticResource ChromeBtn}" Content="✕" Click="OnClose" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- 主体 -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="360" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto" Padding="16,14,16,16"
+                          Background="#0C1014">
+                <StackPanel>
+
+                    <!-- 场景 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="场景资产" />
+                            <TextBlock x:Name="GlbPathText" Style="{StaticResource Body}"
+                                       Foreground="{StaticResource Muted}" FontSize="11.5"
+                                       Text="尚未载入" TextWrapping="Wrap" MaxHeight="58" />
+                            <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                                <Button x:Name="BtnLoad" Style="{StaticResource BtnAccent}" Content="载入 GLB"
+                                        Click="OnLoadClick" />
+                                <Button x:Name="BtnReload" Style="{StaticResource Btn}" Content="重新载入"
+                                        Margin="8,0,0,0" Click="OnReloadClick" />
+                                <Button x:Name="BtnBrowse" Style="{StaticResource Btn}" Content="…"
+                                        Width="36" Margin="8,0,0,0" Click="OnBrowseClick" />
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 引擎嵌入 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="Godot 引擎（可选，保真更高）" />
+                            <Button x:Name="BtnEmbed" Style="{StaticResource Btn}" Content="嵌入 Godot 舞台"
+                                    HorizontalAlignment="Stretch" Click="OnEmbedClick" />
+                            <TextBlock x:Name="EmbedStatus" Style="{StaticResource Body}"
+                                       Foreground="{StaticResource Muted}" FontSize="11.5"
+                                       Margin="0,8,0,0" Text="未启动。装了 Godot 导出 3dbp-stage.exe 后可用。" />
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 机位 -->
+                    <Border Style="{StaticResource Card}" Padding="14,14,10,10">
+                        <StackPanel>
+                            <Grid Margin="0,0,4,0">
+                                <TextBlock Style="{StaticResource Section}" Text="机位预设" />
+                                <TextBlock x:Name="CamCount" Style="{StaticResource Section}"
+                                           HorizontalAlignment="Right" Text="0" />
+                            </Grid>
+                            <ListBox x:Name="CamList" Height="228" Background="Transparent" BorderThickness="0"
+                                     ItemContainerStyle="{StaticResource CamItem}"
+                                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                                     SelectionChanged="OnCameraSelected">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <TextBlock Text="{Binding Name}" Foreground="{StaticResource Text}"
+                                                       FontSize="12.5" VerticalAlignment="Center" />
+                                            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                                                <TextBlock Text="{Binding FovLabel}" Foreground="{StaticResource Muted}"
+                                                           FontSize="11" VerticalAlignment="Center" Margin="0,0,8,0" />
+                                                <Border Background="#1B2330" CornerRadius="4" Padding="5,1">
+                                                    <TextBlock Text="{Binding Tag}" Foreground="#7FA6E8" FontSize="10" />
+                                                </Border>
+                                            </StackPanel>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+                            <Button Style="{StaticResource Btn}" Content="全景取景" HorizontalAlignment="Stretch"
+                                    Margin="0,8,4,0" Click="OnFrameScene" />
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 演出 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="BP 演出联动（切机位）" />
+                            <UniformGrid Columns="2">
+                                <Button Style="{StaticResource Btn}" Content="选人 pick" Margin="0,0,4,6"
+                                        Tag="pick" Click="OnPhaseClick" />
+                                <Button Style="{StaticResource Btn}" Content="禁用 ban" Margin="4,0,0,6"
+                                        Tag="ban" Click="OnPhaseClick" />
+                                <Button Style="{StaticResource Btn}" Content="展示 show" Margin="0,0,4,0"
+                                        Tag="show" Click="OnPhaseClick" />
+                                <Button Style="{StaticResource Btn}" Content="结算 result" Margin="4,0,0,0"
+                                        Tag="result" Click="OnPhaseClick" />
+                            </UniformGrid>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 预览亮度 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="预览亮度（仅对未烘焙资产有效，烘焙资产自带光照）" />
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Slider x:Name="Brightness" Minimum="0.6" Maximum="2.6" Value="1.2"
+                                        TickFrequency="0.1" IsSnapToTickEnabled="True"
+                                        VerticalAlignment="Center" ValueChanged="OnBrightnessChanged" />
+                                <TextBlock x:Name="BrightnessText" Grid.Column="1" Text="1.2×"
+                                           Foreground="{StaticResource Muted}" FontSize="11.5"
+                                           Margin="10,0,0,0" VerticalAlignment="Center" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 分组 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="图层可见性" />
+                            <WrapPanel x:Name="GroupPanel" />
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 统计 -->
+                    <Border Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource Section}" Text="场景统计" />
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="22" />
+                                    <RowDefinition Height="22" />
+                                    <RowDefinition Height="22" />
+                                    <RowDefinition Height="22" />
+                                    <RowDefinition Height="22" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Text="三角面" Foreground="{StaticResource Muted}" FontSize="12" />
+                                <TextBlock Grid.Row="1" Text="顶点" Foreground="{StaticResource Muted}" FontSize="12" />
+                                <TextBlock Grid.Row="2" Text="节点 / 材质" Foreground="{StaticResource Muted}" FontSize="12" />
+                                <TextBlock Grid.Row="3" Text="贴图" Foreground="{StaticResource Muted}" FontSize="12" />
+                                <TextBlock Grid.Row="4" Text="载入耗时" Foreground="{StaticResource Muted}" FontSize="12" />
+                                <TextBlock x:Name="StatTris" Grid.Row="0" Grid.Column="1" Foreground="{StaticResource Text}" FontSize="12" />
+                                <TextBlock x:Name="StatVerts" Grid.Row="1" Grid.Column="1" Foreground="{StaticResource Text}" FontSize="12" />
+                                <TextBlock x:Name="StatNodes" Grid.Row="2" Grid.Column="1" Foreground="{StaticResource Text}" FontSize="12" />
+                                <TextBlock x:Name="StatTex" Grid.Row="3" Grid.Column="1" Foreground="{StaticResource Text}" FontSize="12" />
+                                <TextBlock x:Name="StatTime" Grid.Row="4" Grid.Column="1" Foreground="{StaticResource Text}" FontSize="12" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                </StackPanel>
+            </ScrollViewer>
+
+            <!-- 舞台 -->
+            <Grid Grid.Column="1" x:Name="StageArea" Background="#07090C" ClipToBounds="True">
+                <Viewport3D x:Name="Viewport" ClipToBounds="True">
+                    <ModelVisual3D x:Name="LightsVisual" />
+                    <ModelVisual3D x:Name="SceneVisual" />
+                </Viewport3D>
+
+                <!-- Godot 嵌入层 -->
+                <Grid x:Name="EmbedLayer" Visibility="Collapsed" Background="#07090C" />
+
+                <!-- 顶部信息 -->
+                <Border HorizontalAlignment="Left" VerticalAlignment="Top" Margin="16"
+                        Background="#B30E1216" CornerRadius="8" Padding="10,6" BorderBrush="#232A33" BorderThickness="1">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="HudCamera" Text="—" Foreground="{StaticResource Text}" FontSize="12" />
+                        <TextBlock Text="  ·  " Foreground="{StaticResource Muted}" FontSize="12" />
+                        <TextBlock x:Name="HudState" Text="就绪" Foreground="{StaticResource Muted}" FontSize="12" />
+                    </StackPanel>
+                </Border>
+
+                <!-- 底部提示 -->
+                <Border HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="16"
+                        Background="#B30E1216" CornerRadius="8" Padding="10,6" BorderBrush="#232A33" BorderThickness="1">
+                    <TextBlock Text="左键旋转 · 滚轮推拉 · 右键平移" Foreground="{StaticResource Muted}" FontSize="11.5" />
+                </Border>
+
+                <Border HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="16"
+                        Background="#B30E1216" CornerRadius="8" Padding="10,6" BorderBrush="#232A33" BorderThickness="1">
+                    <TextBlock x:Name="HudFps" Text="— fps" Foreground="{StaticResource Muted}" FontSize="11.5" />
+                </Border>
+
+                <!-- 载入遮罩 -->
+                <Border x:Name="LoadingOverlay" Background="#E607090C" Visibility="Collapsed">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="360">
+                        <TextBlock x:Name="LoadingText" Text="正在载入场景…" Foreground="{StaticResource Text}"
+                                   FontSize="13" HorizontalAlignment="Center" />
+                        <ProgressBar IsIndeterminate="True" Height="3" Margin="0,12,0,0"
+                                     Background="#1B2127" Foreground="{StaticResource Accent}" BorderThickness="0" />
+                        <TextBlock x:Name="LoadingSub" Text="" Foreground="{StaticResource Muted}" FontSize="11.5"
+                                   HorizontalAlignment="Center" Margin="0,10,0,0" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

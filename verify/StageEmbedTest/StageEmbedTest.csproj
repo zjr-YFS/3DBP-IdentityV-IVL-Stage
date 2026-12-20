@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>StageEmbedTest</AssemblyName>
+    <RootNamespace>StageEmbedTest</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <!-- 直接复用插件里的实现，验证的就是最终要装进宿主的同一份代码 -->
+  <ItemGroup>
+    <Compile Include="..\..\plugin\StageHost.cs" Link="StageHost.cs" />
+    <Compile Include="..\..\plugin\StageClient.cs" Link="StageClient.cs" />
+  </ItemGroup>
+
+</Project>

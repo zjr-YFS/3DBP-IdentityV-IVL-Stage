@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ThreeDbpStudio</AssemblyName>
+    <RootNamespace>ThreeDbp.Studio</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <SatelliteResourceLanguages>zh-Hans;en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!-- 复用插件侧的嵌入与 IPC 实现：桌面程序与宿主插件共用同一份代码 -->
+  <ItemGroup>
+    <Compile Include="..\plugin\StageHost.cs" Link="Interop\StageHost.cs" />
+    <Compile Include="..\plugin\StageClient.cs" Link="Interop\StageClient.cs" />
+  </ItemGroup>
+
+  <!-- 运行时资产：机位/灯光数据 + 场馆 GLB -->
+  <ItemGroup>
+    <Content Include="assets\cameras.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="assets\lights.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="assets\rfs_arena.glb" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="assets\rfs_stage_shell.glb" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

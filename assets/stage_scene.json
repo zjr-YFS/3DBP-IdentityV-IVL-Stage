@@ -1,0 +1,6681 @@
+{
+ "source_blend": "D:\\新建文件夹 (4)\\RFS 225rce_uvfix_show.blend",
+ "blender_version": "5.3.1",
+ "render": {
+  "engine": "BLENDER_EEVEE",
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fps": 24,
+  "frame_range": [
+   0,
+   1848
+  ],
+  "view_transform": "AgX",
+  "look": "None",
+  "exposure": 0.45,
+  "display_device": "sRGB"
+ },
+ "scene_stats": {
+  "objects": 493,
+  "tris": null,
+  "verts": null,
+  "materials": 114,
+  "images": 46,
+  "cameras": 27,
+  "lights": 97
+ },
+ "cameras": [
+  {
+   "name": "CAM_AltWide",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -10.0,
+    12.6,
+    -25.0
+   ],
+   "quaternion": [
+    0.144099,
+    0.122463,
+    -0.748246,
+    0.635898
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.366529,
+    -0.161273,
+    0.916323
+   ],
+   "up": [
+    0.059895,
+    0.98691,
+    0.149738
+   ],
+   "lens_mm": 16.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 96.7329,
+   "fov_y_deg": 73.7398,
+   "is_final": true
+  },
+  {
+   "name": "CAM_FinalWide",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    10.5,
+    13.0,
+    26.5
+   ],
+   "quaternion": [
+    0.743467,
+    0.641948,
+    0.141923,
+    -0.122544
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.36443,
+    -0.145772,
+    -0.919751
+   ],
+   "up": [
+    -0.053697,
+    0.989318,
+    -0.135521
+   ],
+   "lens_mm": 15.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 100.3889,
+   "fov_y_deg": 77.3196,
+   "is_final": true
+  },
+  {
+   "name": "CAM_FurnitureDetail",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    0.7,
+    2.9,
+    -0.9
+   ],
+   "quaternion": [
+    0.734363,
+    0.551106,
+    -0.31691,
+    0.237827
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.698604,
+    -0.279442,
+    -0.658684
+   ],
+   "up": [
+    0.203319,
+    0.960163,
+    -0.191701
+   ],
+   "lens_mm": 40.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 48.4555,
+   "fov_y_deg": 33.3985,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_AudA",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -7.4521,
+    4.6,
+    12.52585
+   ],
+   "quaternion": [
+    0.687064,
+    0.629321,
+    -0.267814,
+    0.245306
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.674162,
+    -0.087561,
+    -0.733374
+   ],
+   "up": [
+    0.059258,
+    0.996159,
+    -0.064463
+   ],
+   "lens_mm": 24.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 73.7398,
+   "fov_y_deg": 53.1301,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_AudB",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    13.35006,
+    4.7,
+    5.52978
+   ],
+   "quaternion": [
+    0.593734,
+    0.547324,
+    0.433689,
+    -0.399788
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.949472,
+    -0.081212,
+    -0.303162
+   ],
+   "up": [
+    -0.077364,
+    0.996697,
+    -0.024702
+   ],
+   "lens_mm": 26.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 69.3903,
+   "fov_y_deg": 49.5503,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_PlayA",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -1.60974,
+    4.15,
+    15.31564
+   ],
+   "quaternion": [
+    0.764465,
+    0.641053,
+    0.052215,
+    -0.043785
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.13389,
+    -0.174268,
+    -0.975553
+   ],
+   "up": [
+    -0.023695,
+    0.984698,
+    -0.172649
+   ],
+   "lens_mm": 110.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 18.5866,
+   "fov_y_deg": 12.4517,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_PlayB",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -11.59306,
+    4.3,
+    10.43844
+   ],
+   "quaternion": [
+    0.682415,
+    0.610445,
+    -0.299675,
+    0.26807
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.731741,
+    -0.110991,
+    -0.672485
+   ],
+   "up": [
+    0.081722,
+    0.993821,
+    -0.075104
+   ],
+   "lens_mm": 110.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 18.5866,
+   "fov_y_deg": 12.4517,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_ScreenA",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -14.33201,
+    10.4,
+    8.95564
+   ],
+   "quaternion": [
+    0.602716,
+    0.633792,
+    -0.334091,
+    0.351317
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.846978,
+    0.050232,
+    -0.52925
+   ],
+   "up": [
+    -0.042599,
+    0.998738,
+    0.026619
+   ],
+   "lens_mm": 22.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 78.5788,
+   "fov_y_deg": 57.2209,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_ScreenB",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    14.60022,
+    10.325,
+    -8.26041
+   ],
+   "quaternion": [
+    0.346277,
+    0.365897,
+    0.593771,
+    -0.627414
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.869036,
+    0.055058,
+    0.491677
+   ],
+   "up": [
+    0.04792,
+    0.998483,
+    -0.027112
+   ],
+   "lens_mm": 22.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 78.5788,
+   "fov_y_deg": 57.2209,
+   "is_final": true
+  },
+  {
+   "name": "CAM_MV_WideAud",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    3.6931,
+    4.9,
+    14.28018
+   ],
+   "quaternion": [
+    0.665023,
+    0.736083,
+    0.084602,
+    -0.093642
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.249095,
+    0.101173,
+    -0.96318
+   ],
+   "up": [
+    0.025332,
+    0.994869,
+    0.09795
+   ],
+   "lens_mm": 20.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 83.9744,
+   "fov_y_deg": 61.9275,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_CrowdA",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -8.86553,
+    3.91,
+    11.34735
+   ],
+   "quaternion": [
+    0.667354,
+    0.650096,
+    -0.260261,
+    0.253531
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.67678,
+    -0.026195,
+    -0.73572
+   ],
+   "up": [
+    0.017734,
+    0.999657,
+    -0.019279
+   ],
+   "lens_mm": 24.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 73.7398,
+   "fov_y_deg": 53.1301,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_CrowdB",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    13.79032,
+    4.52615,
+    4.48075
+   ],
+   "quaternion": [
+    0.556654,
+    0.622773,
+    0.398776,
+    -0.378508
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.918089,
+    0.062229,
+    -0.391458
+   ],
+   "up": [
+    0.027489,
+    0.995217,
+    0.093735
+   ],
+   "lens_mm": 26.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 69.3903,
+   "fov_y_deg": 49.5503,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_PlayersA",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -1.56793,
+    3.93,
+    14.91783
+   ],
+   "quaternion": [
+    0.760326,
+    0.645528,
+    0.054962,
+    -0.046664
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.141918,
+    -0.162232,
+    -0.976494
+   ],
+   "up": [
+    -0.023333,
+    0.986753,
+    -0.160546
+   ],
+   "lens_mm": 115.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 17.7917,
+   "fov_y_deg": 11.9143,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_PlayersB",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -11.64388,
+    4.37,
+    9.77037
+   ],
+   "quaternion": [
+    0.680213,
+    0.605098,
+    -0.309116,
+    0.274981
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.748181,
+    -0.116483,
+    -0.65319
+   ],
+   "up": [
+    0.087748,
+    0.993193,
+    -0.076607
+   ],
+   "lens_mm": 115.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 17.7917,
+   "fov_y_deg": 11.9143,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_ScreenA",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    9.05022,
+    3.85,
+    11.58376
+   ],
+   "quaternion": [
+    0.510364,
+    0.795948,
+    0.175732,
+    -0.274067
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.559496,
+    0.417293,
+    -0.716122
+   ],
+   "up": [
+    0.256911,
+    0.908772,
+    0.328832
+   ],
+   "lens_mm": 30.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 61.9275,
+   "fov_y_deg": 43.6028,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_ScreenB",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -12.46631,
+    3.47,
+    -7.78981
+   ],
+   "quaternion": [
+    0.257358,
+    0.410861,
+    -0.464287,
+    0.741213
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.76303,
+    0.436409,
+    0.476794
+   ],
+   "up": [
+    -0.370096,
+    0.899749,
+    -0.231261
+   ],
+   "lens_mm": 30.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 61.9275,
+   "fov_y_deg": 43.6028,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOT_WideAud",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    3.03551,
+    3.47,
+    14.28096
+   ],
+   "quaternion": [
+    0.625197,
+    0.773435,
+    0.065711,
+    -0.081291
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.203293,
+    0.209621,
+    -0.956416
+   ],
+   "up": [
+    0.043583,
+    0.977783,
+    0.20504
+   ],
+   "lens_mm": 20.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 83.9744,
+   "fov_y_deg": 61.9275,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOW_Follow",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -1.90159,
+    2.6,
+    5.40638
+   ],
+   "quaternion": [
+    0.582193,
+    0.556331,
+    -0.428667,
+    0.409625
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.953922,
+    -0.045408,
+    -0.296598
+   ],
+   "up": [
+    0.04336,
+    0.998969,
+    -0.013482
+   ],
+   "lens_mm": 48.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 41.1121,
+   "fov_y_deg": 28.0725,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOW_Orbit",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -12.88237,
+    10.2,
+    10.46922
+   ],
+   "quaternion": [
+    0.618008,
+    0.658334,
+    -0.294113,
+    0.313304
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.774499,
+    0.063127,
+    -0.629418
+   ],
+   "up": [
+    -0.048989,
+    0.998006,
+    0.039813
+   ],
+   "lens_mm": 22.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 400.0,
+   "fov_x_deg": 78.5788,
+   "fov_y_deg": 57.2209,
+   "is_final": true
+  },
+  {
+   "name": "CAM_SHOW_Wide",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    1.33229,
+    6.1,
+    -9.75719
+   ],
+   "quaternion": [
+    0.073943,
+    0.046137,
+    0.845168,
+    -0.527347
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.155974,
+    -0.439553,
+    0.884571
+   ],
+   "up": [
+    -0.076328,
+    0.898217,
+    0.432876
+   ],
+   "lens_mm": 30.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 61.9275,
+   "fov_y_deg": 43.6028,
+   "is_final": true
+  },
+  {
+   "name": "CAM_Tableau",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    -7.0,
+    4.9,
+    12.0
+   ],
+   "quaternion": [
+    0.753514,
+    0.610008,
+    -0.190552,
+    0.154261
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.464953,
+    -0.208188,
+    -0.86051
+   ],
+   "up": [
+    0.098966,
+    0.978089,
+    -0.183161
+   ],
+   "lens_mm": 30.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 61.9275,
+   "fov_y_deg": 43.6028,
+   "is_final": true
+  },
+  {
+   "name": "CAM_TrussDetail",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "position": [
+    13.0,
+    9.0,
+    19.0
+   ],
+   "quaternion": [
+    0.586015,
+    0.767659,
+    0.157398,
+    -0.206186
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.483312,
+    0.263625,
+    -0.834812
+   ],
+   "up": [
+    0.132086,
+    0.964625,
+    0.228148
+   ],
+   "lens_mm": 20.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 83.9744,
+   "fov_y_deg": 61.9275,
+   "is_final": true
+  },
+  {
+   "name": "CAM_AudienceWide",
+   "collections": [
+    "COL_Camera"
+   ],
+   "position": [
+    12.0,
+    14.2,
+    26.0
+   ],
+   "quaternion": [
+    0.79374,
+    0.569172,
+    0.174335,
+    -0.125011
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.396905,
+    -0.320832,
+    -0.859961
+   ],
+   "up": [
+    -0.134447,
+    0.947136,
+    -0.291302
+   ],
+   "lens_mm": 21.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 2000.0,
+   "fov_x_deg": 81.2026,
+   "fov_y_deg": 59.4898,
+   "is_final": false
+  },
+  {
+   "name": "CAM_Q1",
+   "collections": [
+    "Scene Collection"
+   ],
+   "position": [
+    7.2,
+    2.8,
+    -1.0
+   ],
+   "quaternion": [
+    0.713319,
+    0.56095,
+    0.330249,
+    -0.259706
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.741012,
+    -0.235776,
+    -0.628737
+   ],
+   "up": [
+    -0.179782,
+    0.971807,
+    -0.152542
+   ],
+   "lens_mm": 45.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 43.6028,
+   "fov_y_deg": 29.8628,
+   "is_final": false
+  },
+  {
+   "name": "CAM_Q2",
+   "collections": [
+    "Scene Collection"
+   ],
+   "position": [
+    7.5,
+    2.6,
+    -3.5
+   ],
+   "quaternion": [
+    0.576868,
+    0.456887,
+    0.530795,
+    -0.420397
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.970055,
+    -0.229041,
+    -0.080838
+   ],
+   "up": [
+    -0.228249,
+    0.973417,
+    -0.019021
+   ],
+   "lens_mm": 45.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 43.6028,
+   "fov_y_deg": 29.8628,
+   "is_final": false
+  },
+  {
+   "name": "TMP_CAM",
+   "collections": [
+    "Scene Collection"
+   ],
+   "position": [
+    0.0,
+    30.0,
+    30.0
+   ],
+   "quaternion": [
+    0.920604,
+    0.390498,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -0.695022,
+    -0.718988
+   ],
+   "up": [
+    0.0,
+    0.718988,
+    -0.695022
+   ],
+   "lens_mm": 28.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 65.4705,
+   "fov_y_deg": 46.3972,
+   "is_final": false
+  },
+  {
+   "name": "TMP_RENDER_CAM",
+   "collections": [
+    "Scene Collection"
+   ],
+   "position": [
+    -1.4,
+    2.8,
+    6.4
+   ],
+   "quaternion": [
+    0.785412,
+    0.546949,
+    0.237804,
+    -0.165603
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.520266,
+    -0.346844,
+    -0.780399
+   ],
+   "up": [
+    -0.192394,
+    0.937923,
+    -0.288591
+   ],
+   "lens_mm": 42.0,
+   "sensor_fit": "AUTO",
+   "sensor_width": 36.0,
+   "sensor_height": 24.0,
+   "clip_start": 0.1,
+   "clip_end": 1000.0,
+   "fov_x_deg": 46.3972,
+   "fov_y_deg": 31.8908,
+   "is_final": false
+  }
+ ],
+ "lights": [
+  {
+   "name": "LGT_Mover_A1",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.78112,
+    6.6,
+    -6.58112
+   ],
+   "quaternion": [
+    0.743716,
+    0.54813,
+    -0.30805,
+    0.227037
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.675404,
+    -0.296016,
+    -0.675428
+   ],
+   "up": [
+    0.209312,
+    0.955183,
+    -0.209319
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.15,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A3",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -6.38112,
+    6.6,
+    -6.58112
+   ],
+   "quaternion": [
+    0.720551,
+    0.578233,
+    0.298469,
+    -0.239517
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.690339,
+    -0.216556,
+    -0.690316
+   ],
+   "up": [
+    -0.153131,
+    0.97627,
+    -0.153126
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.15,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A5",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -5.95685,
+    7.4,
+    5.15685
+   ],
+   "quaternion": [
+    0.321871,
+    0.206976,
+    0.777086,
+    -0.499697
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.643352,
+    -0.414928,
+    0.643377
+   ],
+   "up": [
+    -0.293393,
+    0.909854,
+    0.293405
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.3,
+    0.75,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A7",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.35685,
+    7.4,
+    5.15685
+   ],
+   "quaternion": [
+    0.307534,
+    0.22776,
+    -0.742437,
+    0.54985
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.67639,
+    -0.29158,
+    0.676371
+   ],
+   "up": [
+    0.206181,
+    0.956547,
+    0.206175
+   ],
+   "energy_w": 42000.0,
+   "color": [
+    0.3,
+    0.75,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_BeamIn0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn4",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "RF_BeamIn5",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 21150.0,
+   "color": [
+    1.0,
+    0.035,
+    0.035
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 9.5,
+   "spot_blend": 0.18
+  },
+  {
+   "name": "LGT_Mover_B1",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    6.2,
+    -6.7
+   ],
+   "quaternion": [
+    2e-05,
+    6e-06,
+    -0.964081,
+    0.26561
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    2.2e-05,
+    -0.858903,
+    0.512139
+   ],
+   "up": [
+    3.6e-05,
+    0.512139,
+    0.858902
+   ],
+   "energy_w": 21000.0,
+   "color": [
+    0.55,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B3",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -5.14974,
+    6.6,
+    2.3
+   ],
+   "quaternion": [
+    0.838833,
+    0.215361,
+    -0.484273,
+    0.124332
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.417175,
+    -0.876322,
+    -0.240883
+   ],
+   "up": [
+    0.758896,
+    0.481725,
+    -0.438198
+   ],
+   "energy_w": 21000.0,
+   "color": [
+    0.55,
+    0.55,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B5",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.58897,
+    6.8,
+    2.9
+   ],
+   "quaternion": [
+    0.837052,
+    0.222101,
+    0.483292,
+    -0.128235
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.429359,
+    -0.868453,
+    -0.24787
+   ],
+   "up": [
+    -0.752118,
+    0.495771,
+    -0.4342
+   ],
+   "energy_w": 21000.0,
+   "color": [
+    0.35,
+    0.85,
+    0.95
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_BeamOut0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut4",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "RF_BeamOut5",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 18900.0,
+   "color": [
+    1.0,
+    0.06,
+    0.09
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 10.5,
+   "spot_blend": 0.2
+  },
+  {
+   "name": "LGT_Mover_A0",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    8.3,
+    6.6,
+    -0.5
+   ],
+   "quaternion": [
+    0.569214,
+    0.419519,
+    -0.569214,
+    0.419519
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.955183,
+    -0.296016,
+    -0.0
+   ],
+   "up": [
+    0.296016,
+    0.955183,
+    0.0
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.12,
+    0.22
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A2",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    6.6,
+    -9.1
+   ],
+   "quaternion": [
+    0.779922,
+    0.625877,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -0.216556,
+    -0.97627
+   ],
+   "up": [
+    0.0,
+    0.97627,
+    -0.216556
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.12,
+    0.22
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A4",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -8.3,
+    7.4,
+    -0.5
+   ],
+   "quaternion": [
+    0.594754,
+    0.38245,
+    0.594754,
+    -0.38245
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.909854,
+    -0.414929,
+    -0.0
+   ],
+   "up": [
+    -0.414929,
+    0.909854,
+    -0.0
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.3,
+    0.55
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_A6",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    7.4,
+    7.5
+   ],
+   "quaternion": [
+    0.0,
+    -0.0,
+    0.803611,
+    -0.595156
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.0,
+    -0.29158,
+    0.956547
+   ],
+   "up": [
+    -0.0,
+    0.956547,
+    0.29158
+   ],
+   "energy_w": 14280.0,
+   "color": [
+    1.0,
+    0.3,
+    0.55
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 20.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_AudWash0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_AudWash7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 8325.0,
+   "color": [
+    1.0,
+    0.93,
+    0.9
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 46.0,
+   "spot_blend": 0.75
+  },
+  {
+   "name": "LGT_Mover_B0",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    5.06936,
+    6.2,
+    -3.6
+   ],
+   "quaternion": [
+    0.48204,
+    0.132805,
+    0.834918,
+    -0.230025
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.443525,
+    -0.858903,
+    0.25607
+   ],
+   "up": [
+    -0.743831,
+    0.512139,
+    0.429452
+   ],
+   "energy_w": 7140.0,
+   "color": [
+    1.0,
+    0.35,
+    0.75
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B2",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -5.14974,
+    6.6,
+    -3.3
+   ],
+   "quaternion": [
+    0.484294,
+    0.124337,
+    -0.838821,
+    0.215358
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.417186,
+    -0.876322,
+    0.240863
+   ],
+   "up": [
+    0.758917,
+    0.481725,
+    0.438161
+   ],
+   "energy_w": 7140.0,
+   "color": [
+    1.0,
+    0.35,
+    0.75
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "LGT_Mover_B4",
+   "collections": [
+    "COL_ShowLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -0.3,
+    6.8,
+    6.3
+   ],
+   "quaternion": [
+    0.966554,
+    0.256463,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -0.868453,
+    -0.495771
+   ],
+   "up": [
+    0.0,
+    0.495771,
+    -0.868453
+   ],
+   "energy_w": 7140.0,
+   "color": [
+    1.0,
+    0.55,
+    0.25
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.25,
+   "spot_size_deg": 17.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_EdgeBlue0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "RF_EdgeBlue1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "RF_EdgeBlue2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "RF_EdgeBlue3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 6750.0,
+   "color": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 7.0,
+   "spot_blend": 0.16
+  },
+  {
+   "name": "聚光",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -9.42,
+    16.83,
+    13.16
+   ],
+   "quaternion": [
+    0.335943,
+    -0.083517,
+    0.851821,
+    0.393151
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.406436,
+    -0.676915,
+    -0.613675
+   ],
+   "up": [
+    -0.506657,
+    -0.725902,
+    0.46515
+   ],
+   "energy_w": 5237.1,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 85.656,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.001",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    14.79,
+    16.83,
+    11.94
+   ],
+   "quaternion": [
+    0.305306,
+    -0.194899,
+    -0.863276,
+    -0.351507
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.551137,
+    -0.676915,
+    -0.487887
+   ],
+   "up": [
+    0.39011,
+    -0.725902,
+    0.566463
+   ],
+   "energy_w": 5237.1,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 85.656,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.002",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    7.03,
+    16.83,
+    -25.17
+   ],
+   "quaternion": [
+    0.586924,
+    -0.510778,
+    -0.622961,
+    0.080899
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.541426,
+    -0.465122,
+    0.700371
+   ],
+   "up": [
+    0.813906,
+    -0.498782,
+    0.29795
+   ],
+   "energy_w": 5237.1,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 85.656,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "LGT_AudCross0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudCross7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2664.0,
+   "color": [
+    1.0,
+    0.9,
+    0.86
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.2,
+   "spot_size_deg": 42.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_Follow_CHAR_Batter",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.20822,
+    4.9,
+    3.81257
+   ],
+   "quaternion": [
+    0.602221,
+    0.100165,
+    -0.781288,
+    0.129948
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.31303,
+    -0.946161,
+    0.082411
+   ],
+   "up": [
+    0.914984,
+    0.323696,
+    0.240886
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Cheer",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.00068,
+    4.9,
+    3.98783
+   ],
+   "quaternion": [
+    0.594486,
+    0.100021,
+    -0.786803,
+    0.132378
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.314788,
+    -0.944944,
+    0.089388
+   ],
+   "up": [
+    0.909005,
+    0.327233,
+    0.258125
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Composer",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.13295,
+    4.9,
+    3.4877
+   ],
+   "quaternion": [
+    0.626352,
+    0.100587,
+    -0.763244,
+    0.122571
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.30709,
+    -0.949717,
+    0.061097
+   ],
+   "up": [
+    0.931461,
+    0.313109,
+    0.18532
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Puppet",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    1.31474,
+    4.9,
+    3.68319
+   ],
+   "quaternion": [
+    0.608748,
+    0.100282,
+    -0.776534,
+    0.127923
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.31149,
+    -0.947159,
+    0.076579
+   ],
+   "up": [
+    0.91977,
+    0.320766,
+    0.226124
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "LGT_Follow_CHAR_Queen",
+   "collections": [
+    "COL_FinalCam"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    3.30183,
+    4.9,
+    0.97021
+   ],
+   "quaternion": [
+    0.725554,
+    0.102437,
+    -0.673816,
+    0.095132
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.276095,
+    -0.960913,
+    -0.020444
+   ],
+   "up": [
+    0.95829,
+    0.276851,
+    -0.070958
+   ],
+   "energy_w": 2600.0,
+   "color": [
+    1.0,
+    0.93,
+    0.82
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.18,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.45
+  },
+  {
+   "name": "聚光.003",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    12.52,
+    15.43,
+    2.45
+   ],
+   "quaternion": [
+    0.909961,
+    0.0,
+    0.0,
+    -0.414693
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.75471,
+    -0.656059,
+    0.0
+   ],
+   "up": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 2058.2,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.004",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    2.41,
+    15.34,
+    13.69
+   ],
+   "quaternion": [
+    0.871496,
+    0.343292,
+    -0.128351,
+    -0.325839
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.479811,
+    -0.55196,
+    -0.681998
+   ],
+   "up": [
+    0.447431,
+    0.514711,
+    -0.731354
+   ],
+   "energy_w": 2058.2,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "LGT_AudUp0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp8",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AudUp9",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.4,
+   "spot_size_deg": 30.0,
+   "spot_blend": 0.7
+  },
+  {
+   "name": "LGT_AvFill0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill4",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill5",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill6",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "LGT_AvFill7",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1581.75,
+   "color": [
+    1.0,
+    0.82,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 112.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "聚光.005",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -18.52,
+    9.94,
+    7.05
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 1407.9,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "聚光.006",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    -15.79,
+    1.74,
+    -0.18
+   ],
+   "quaternion": [
+    0.706676,
+    0.024678,
+    -0.024678,
+    -0.706676
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.997564,
+    -0.0,
+    -0.069756
+   ],
+   "up": [
+    0.069756,
+    0.0,
+    -0.997564
+   ],
+   "energy_w": 1407.9,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0,
+   "spot_size_deg": 45.0,
+   "spot_blend": 0.15
+  },
+  {
+   "name": "Light",
+   "collections": [
+    "Collection"
+   ],
+   "light_type": "POINT",
+   "position": [
+    4.07625,
+    5.90386,
+    -1.00545
+   ],
+   "quaternion": [
+    0.570948,
+    0.169076,
+    0.75588,
+    -0.272171
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    -0.566393,
+    -0.794672,
+    0.218391
+   ],
+   "up": [
+    -0.771101,
+    0.604525,
+    0.199883
+   ],
+   "energy_w": 1000.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.0
+  },
+  {
+   "name": "LGT_AudKick0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudKick1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudKick2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AudKick3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 999.0,
+   "color": [
+    0.5,
+    0.65,
+    1.0
+   ],
+   "use_shadow": false,
+   "soft_size_m": 1.0,
+   "spot_size_deg": 40.0,
+   "spot_blend": 0.6
+  },
+  {
+   "name": "LGT_AvWashRed0",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "LGT_AvWashRed1",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "LGT_AvWashRed2",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "LGT_AvWashRed3",
+   "collections": [
+    "COL_AudienceLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 582.75,
+   "color": [
+    1.0,
+    0.3,
+    0.34
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 12.0,
+   "area_size_y_m": 3.0,
+   "shape": "RECTANGLE"
+  },
+  {
+   "name": "RF_ScreenAcc0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 540.0,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_ScreenAcc1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 540.0,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_ScreenAcc2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 540.0,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 26.0,
+   "spot_blend": 0.35
+  },
+  {
+   "name": "RF_RoofWash0",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash1",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash2",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash3",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash4",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash5",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash6",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_RoofWash7",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "SPOT",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 270.0,
+   "color": [
+    0.32,
+    0.46,
+    0.92
+   ],
+   "use_shadow": true,
+   "soft_size_m": 0.12,
+   "spot_size_deg": 78.0,
+   "spot_blend": 0.55
+  },
+  {
+   "name": "RF_CeilingFill",
+   "collections": [
+    "COL_RigLights"
+   ],
+   "light_type": "AREA",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "energy_w": 135.0,
+   "color": [
+    0.62,
+    0.68,
+    0.8
+   ],
+   "use_shadow": false,
+   "soft_size_m": 0.0,
+   "area_size_m": 24.0,
+   "area_size_y_m": 0.25,
+   "shape": "SQUARE"
+  }
+ ],
+ "collections": [
+  {
+   "name": "COL_Atmosphere",
+   "object_count": 1,
+   "tris": 1872
+  },
+  {
+   "name": "COL_Audience",
+   "object_count": 43,
+   "tris": 304453
+  },
+  {
+   "name": "COL_Audience_OLD",
+   "object_count": 21,
+   "tris": 318938
+  },
+  {
+   "name": "COL_AudienceLights",
+   "object_count": 42,
+   "tris": 0
+  },
+  {
+   "name": "COL_Camera",
+   "object_count": 1,
+   "tris": 0
+  },
+  {
+   "name": "COL_Characters",
+   "object_count": 15,
+   "tris": 96293
+  },
+  {
+   "name": "COL_Clutter_Hidden",
+   "object_count": 128,
+   "tris": 9780
+  },
+  {
+   "name": "COL_FinalCam",
+   "object_count": 27,
+   "tris": 0
+  },
+  {
+   "name": "COL_PixelLights",
+   "object_count": 40,
+   "tris": 6720
+  },
+  {
+   "name": "COL_Reflection",
+   "object_count": 1,
+   "tris": 0
+  },
+  {
+   "name": "COL_RigFixtures",
+   "object_count": 4,
+   "tris": 4052
+  },
+  {
+   "name": "COL_RigLights",
+   "object_count": 28,
+   "tris": 0
+  },
+  {
+   "name": "COL_Roof",
+   "object_count": 10,
+   "tris": 22776
+  },
+  {
+   "name": "COL_ShowLights",
+   "object_count": 14,
+   "tris": 0
+  },
+  {
+   "name": "COL_Stage_Chairs",
+   "object_count": 5,
+   "tris": 31500
+  },
+  {
+   "name": "COL_Truss",
+   "object_count": 3,
+   "tris": 34676
+  },
+  {
+   "name": "Collection",
+   "object_count": 106,
+   "tris": 28874
+  }
+ ],
+ "materials": [
+  {
+   "name": "1786135959046",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "AT_Birch 1_0",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "NORMAL_MAP",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "AT_Birch 2_0",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "NORMAL_MAP",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "AT_Birch 3_0",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "NORMAL_MAP",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_AccentRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_AluMetal",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_LeatherBlack",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_LeatherRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_Plastic",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "CHR_Rubber",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "Fully Transparent",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_030230",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_031550",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_032523",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_050254",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260808_052402",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "IMG_20260811_033536",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceConcrete.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "MIX_RGB",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "TEX_WAVE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceCrowd.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceCrowdBlue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceCrowdRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceFloor.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceFrame",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceLED_Blue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceLED_Red",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceRail",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceSeat.005",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAP_RANGE",
+    "MIX_RGB",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "TEX_WAVE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_AudienceWood.016",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Desk_Carbon",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "MAPPING",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "UVMAP"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Desk_FrameMetal",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "MAPPING",
+    "MIX_RGB",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "UVMAP"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Pixel_RFS",
+   "node_types": [
+    "EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "MAT_Pixel_YFS",
+   "node_types": [
+    "EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_BandPanel.014",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CeilingBacking",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CeilingPanel.014",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BUMP",
+    "OUTPUT_MATERIAL",
+    "TEX_COORD",
+    "TEX_IMAGE",
+    "TEX_NOISE",
+    "UVMAP",
+    "VALTORGB"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CoveBlue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_CoveRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_Fixture",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_FogVolume.014",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "MAP_RANGE",
+    "OUTPUT_MATERIAL",
+    "PRINCIPLED_VOLUME",
+    "SEPXYZ",
+    "TEX_COORD"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LED_Cool",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LensBlue",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LensRed",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_LensWhite",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "HAS_EMISSION",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_RibSteel",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_StageReflect",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_Truss",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "RF_TrussDark",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "UV 纹理检查器",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "キャスター.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "パイプ中.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "パイプ前.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "パイプ後.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "上半身",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "上口",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "上牙",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "下半身",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "下口",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "下牙",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "中密度纤维板因布亚瓜拉拉皮斯*",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "刀",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "嘴绳上",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "嘴绳下",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "嘴绳连",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发.002",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发1",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "头发3",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "宝石",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "布",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "彩球",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "手持",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "挂件",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.002",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.003",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新建.004",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新規材質1",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "新規材質2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "棍",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "棍2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "灰尘着色器",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "眼",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼睛",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼镜",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼镜片",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "眼镜片.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "程序黑丝",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "背もたれ.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "脖子",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "脸",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "脸.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "腰掛け.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "腰掛け上.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "needs_manual": false
+  },
+  {
+   "name": "腿",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "腿.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "船",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "螃蟹",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "裙子",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "裙摆",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "裤腿",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体.001",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体.002",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体.003",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "身体2",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "镜子",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "镜子鸟",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "面",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  },
+  {
+   "name": "饰品",
+   "node_types": [
+    "BSDF_PRINCIPLED",
+    "BSDF_TRANSPARENT",
+    "GROUP",
+    "MIX_SHADER",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE",
+    "VALUE"
+   ],
+   "needs_manual": true
+  }
+ ]
+}
